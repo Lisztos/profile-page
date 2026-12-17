@@ -10,6 +10,22 @@ import { jsonLd } from "@/lib/jsonld";
 import { site } from "@/lib/site";
 import "./globals.css";
 
+const portraitImage = {
+  url: site.portrait.src,
+  width: site.portrait.width,
+  height: site.portrait.height,
+  alt: site.portrait.alt,
+  type: "image/jpeg",
+};
+
+const twitterImage = {
+  url: site.twitterImage.src,
+  width: site.twitterImage.width,
+  height: site.twitterImage.height,
+  alt: site.twitterImage.alt,
+  type: "image/jpeg",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: site.title,
@@ -19,11 +35,18 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     url: site.url,
+    images: [portraitImage],
   },
   twitter: {
     card: "summary_large_image",
     title: site.title,
     description: site.description,
+    images: [twitterImage],
+  },
+  verification: {
+    other: {
+      "msvalidate.01": "57F8E110799D7B520304C678CB87F9B1",
+    },
   },
 };
 

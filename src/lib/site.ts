@@ -13,6 +13,20 @@ export const site = {
   email: "adrian@lisztostech.com",
   addressLocality: "Basel",
   addressCountry: "CH",
+  /** Permanent portrait URL. Crawlers, Open Graph, and Person schema all use this file. */
+  portrait: {
+    src: "/images/adrian-sanchez-portrait.jpg",
+    width: 800,
+    height: 1202,
+    alt: "Adrian Sanchez, software engineer in Basel",
+  },
+  /** 2:1 card for Twitter's large summary image. Open Graph keeps the full portrait. */
+  twitterImage: {
+    src: "/images/adrian-sanchez-twitter.jpg",
+    width: 1200,
+    height: 628,
+    alt: "Adrian Sanchez monogram",
+  },
   logos: {
     mark: "/images/logo-as-clear.png",
     markSquare: "/images/logo-as.png",
