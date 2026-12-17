@@ -43,6 +43,11 @@ export const metadata: Metadata = {
     description: site.description,
     images: [twitterImage],
   },
+  verification: {
+    other: {
+      "msvalidate.01": "57F8E110799D7B520304C678CB87F9B1",
+    },
+  },
 };
 
 export default function RootLayout({
