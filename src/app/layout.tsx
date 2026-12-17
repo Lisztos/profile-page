@@ -18,6 +18,14 @@ const portraitImage = {
   type: "image/jpeg",
 };
 
+const twitterImage = {
+  url: site.twitterImage.src,
+  width: site.twitterImage.width,
+  height: site.twitterImage.height,
+  alt: site.twitterImage.alt,
+  type: "image/jpeg",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: site.title,
@@ -33,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: site.title,
     description: site.description,
-    images: [portraitImage],
+    images: [twitterImage],
   },
 };
 
